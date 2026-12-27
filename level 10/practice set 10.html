@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practice set 10</title>
+    <style>
+        .my-button{
+            height: 20px;
+            width: 70px;
+            background-color: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        .js-clickTwice{
+            height: 40px;
+            width: 140px;
+            background-color: gray;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button class="my-button">click me</button>
+
+
+    <script>
+    //task 1
+        // let multiply = (num1, num2) => num1*num2;
+        // console.log(multiply (5,4))
+
+    //task 2
+        // let greeting = () => console.log('namaste');
+        // let RunTwice = twoTimes =>{
+        //     twoTimes();
+        //     twoTimes();
+        // }
+        // RunTwice(greeting);
+
+    //task 3 & 4
+        // let buttonElement = document.querySelector('.my-button');
+        //     buttonElement.addEventListener('click', event => {
+        //         setTimeout(doubleTheSize, 2000);
+        //     })
+
+        // function doubleTheSize() { 
+        //     let buttonElement = document.querySelector('.my-button');
+        //     buttonElement
+        // .classList.add('js-clickTwice');
+        // }
+
+    //task 5
+        let arr = [5,20,15,10]
+        sum = 0;
+        arr.forEach(num => sum += num);
+        console.log(sum);
+
+    //task 6
+        let squares = arr.map(num => num * num);
+        console.log(squares)
+
+    </script>
+</body>
+</html>

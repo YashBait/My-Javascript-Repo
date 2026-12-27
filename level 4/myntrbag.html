@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Myntra Bag</title>
+    <style>
+        .button1{
+            background-color: #80E68A;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .button2{
+            border: black solid 1px;
+            border-radius: 8px;
+            background-color: white;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!--why we add this line here again (document.querySelector(`.items-summary`).innerText = `items in bag ${cartquantity}`;)  becausse first time we add 
+    this line already in script tag, that only works when the page loads,  but when we click on the buttons that the items update in console not in our page 
+    that wht we write that code in every button so when we click that button the code automatically runs  -->
+    <button class="button1" onclick="cartquantity++;
+    document.querySelector(`.items-summary`).innerText = `items in bag ${cartquantity}`;">Add to Bag</button>
+
+    <button class="button2" onclick="cartquantity--;
+    document.querySelector(`.items-summary`).innerText = `items in bag ${cartquantity}`; ">Add To Wishlist</button>
+
+    <button class="button1" onclick="cartquantity+=2;
+    document.querySelector(`.items-summary`).innerText = `items in bag ${cartquantity}`; ">Add to Bag 1+1</button>
+
+    <h1 class="items-summary"></h1>
+
+    <script>
+       let cartquantity = 0; 
+       document.querySelector(`.items-summary`).innerText = `items in bag ${cartquantity}`;
+    </script>
+</body>
+</html>
